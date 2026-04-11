@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-primary: #C8860A;
+  --color-secondary: #1A3A1A;
+  --color-accent: #E8C97E;
+  --color-dark: #121212;
+  --color-light: #FAF9F6;
+}
+
+@layer base {
+  body {
+    @apply bg-light text-dark font-sans antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif tracking-tight;
+  }
+}
+
+.hero-gradient {
+  background: linear-gradient(rgba(18, 18, 18, 0.4), rgba(18, 18, 18, 0.7)),
+              url('./assets/images/rhino.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.safari-card-gradient-1 { background: linear-gradient(rgba(26, 58, 26, 0.85), rgba(26, 58, 26, 0.85)); }
+.safari-card-gradient-2 { background: linear-gradient(rgba(200, 134, 10, 0.85), rgba(200, 134, 10, 0.85)); }
+.safari-card-gradient-3 { background: linear-gradient(rgba(71, 85, 105, 0.85), rgba(71, 85, 105, 0.85)); }
+.safari-card-gradient-4 { background: linear-gradient(rgba(13, 148, 136, 0.85), rgba(13, 148, 136, 0.85)); }
+
+.glass-nav {
+  @apply backdrop-blur-lg bg-white/5 border-b border-white/10;
+}
+
+.solid-nav {
+  @apply bg-secondary shadow-2xl;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
