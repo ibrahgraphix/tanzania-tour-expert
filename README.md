@@ -1,20 +1,24 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+Tanzania Tour Expert – Website
 
-# Run and deploy your AI Studio app
+A modern and responsive tourism website built to showcase travel experiences, tour packages, and booking services for Tanzania Tour Expert.
 
-This contains everything you need to run your app locally.
+Overview
 
-View your app in AI Studio: https://ai.studio/apps/8d5438d0-e51c-4c4d-8333-afb157849628
+This project is a fully functional frontend website designed to promote tourism services in Tanzania. It highlights destinations, tours, and provides users with an engaging way to explore and plan their trips.
 
-## Run Locally
+Features
+- Responsive design (mobile, tablet, desktop)
+- Tour packages and destination showcase
+- Attractive UI with images and layouts
+- Contact / inquiry section
+- Fast performance using modern tools
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Installation & Setup
+Clone the repository:
+git clone https://github.com/your-username/tanzania-tour-expert.git
+Navigate into the project:
+cd tanzania-tour-expert
+Install dependencies:
+npm install
+Run the development server:
+npm run dev
